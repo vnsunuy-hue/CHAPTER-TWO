@@ -1,0 +1,28 @@
+
+backend:
+  name: github
+  repo: vnsunuy-hue/CHAPTER-TWO
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "website"
+    label: "Konten Website"
+    files:
+      - name: "beranda"
+        label: "Beranda"
+        file: "content/home.json"
+        format: json
+        fields:
+          - label: "Judul utama"
+            name: "title"
+            widget: "string"
+          - label: "Deskripsi"
+            name: "description"
+            widget: "text"
+          - label: "Pengumuman"
+            name: "announcement"
+            widget: "text"
+            required: false
